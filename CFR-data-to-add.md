@@ -1,6 +1,5 @@
 https://www.cfr.org/interactive/cyber-operations/compromise-cryptocurrency-exchanges-south-korea << "Believed to be the work of a subset of the Lazarus Group known as Bluenoroff" (add with a relation (?))  
 
-https://www.cfr.org/interactive/cyber-operations/magic-hound << new with relation (?)  
 https://www.cfr.org/interactive/cyber-operations/winnti-umbrella << new (?)  
 https://www.cfr.org/interactive/cyber-operations/operation-bugdrop << new (?)  
 https://www.cfr.org/interactive/cyber-operations/red-october << new (?)  
